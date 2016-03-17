@@ -1,4 +1,9 @@
-## Naming a Feature
+## Table Of Contents 
+
+Naming a feature 
+Naming a chore
+
+### Naming a Feature
 
 To name a feature, do the following: 
 * prefix the branch name with `ft`
