@@ -1,23 +1,21 @@
-### Naming a Feature
+### Branch Naming
 
-To name a feature, do the following: 
-1. prefix the branch name with `ft`
-2. followed by the branch name
-3. then its ID on Pivotal Tracker 
+Branches created should be named using the following format:
 
-_Note: Ensure you separate each item with a dash. _
+```
+{story type}-{2-3 word summary}-{pivotal tracker id}
+```
 
-Putting all this together, if I have a feature on Pivotal Tracker with ID 11129301 and title `Add Event Staff` then I could name my branch `ft-add-event-staff-11129301`
+`story-type` - Indicates the context of the branch and should be one of:
 
-***
+- ft == Feature
+- bg == Bug
+- ch == Chore
 
-### Naming a Chore
+`story-summary` - Short 2-3 words summary about what the branch contains
 
-To name a Chore, do the following: 
-1. prefix the branch name with `ch`
-2. followed by the branch name
-3. then its ID on Pivotal Tracker 
+**Example**
 
-_Note: Ensure you separate each item with a dash. _
-
-Putting all this together, if I have a chore on Pivotal Tracker with ID 11129301 and title `JS linter` then I could name my branch `ch-js-linter-11129301`
+```
+ft-resources-rest-endpoints-111504508
+```

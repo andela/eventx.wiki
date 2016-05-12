@@ -1,1 +1,1 @@
-Welcome to the eventx wiki!
+Welcome to the core infrasture wiki!
